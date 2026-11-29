@@ -7,7 +7,7 @@
         <DropdownSelection timestamp="2026-05-15T10:28:07.146949900Z">
           <Target type="DEFAULT_BOOT">
             <handle>
-              <DeviceId pluginId="LocalEmulator" identifier="path=C:\Users\kurat\.android\avd\Pixel_6.avd" />
+              <DeviceId pluginId="LocalEmulator" identifier="path=C:\Users\balvan\.android\avd\Pixel_6.avd" />
             </handle>
           </Target>
         </DropdownSelection>
